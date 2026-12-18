@@ -1,4 +1,4 @@
-Extract Hilla-Muse.zip and work inside the Hilla folder containing run.mjs. Read README.md, skills/hilla-roblox/SKILL.md and references/stage.md inside that skill. Keep all files private. Use your local render environment without paid generation or outside uploads.
+Extract this private project and work inside the folder containing run.mjs. Read README.md, skills/hilla-roblox/SKILL.md and references/stage.md inside that skill. Keep all files private. Use your local render environment without paid generation or outside uploads.
 
 Test 1 — Render the supplied new story وقّع صاحبك exactly as authored. Keep the cast, lighting, captions, mix and timing. Run these commands independently and check their output.
 
@@ -8,4 +8,4 @@ node run.mjs
 
 Check the coin, the 3 misses, the hand contacting the red button at frame 373, the drop and the final coin. Watch the exported movie and check Arabic direction and sound. Return episodes/drop/Hilla_720.mp4, Hilla.srt and the probe JSON. Expect 495 frames at 30 fps, 720 by 1280, 16.5 seconds and stereo 48 kHz. Report the exact error if any part was blocked.
 
-Test 2 — Independently direct a new 5 to 8 second silent Sudanese Arabic gag. A boy opens an umbrella under a perfectly clear sky. Only under his umbrella does it start raining. Use the bundled cast and neighbourhood, a clear cause and reaction, at least three angles, a newly rigged umbrella and short readable captions. Use skills/hilla-roblox/scripts/new.mjs to make episodes/umbrella. Preserve the other episodes. Render and inspect the scene. Return its own MP4, story.js and episode.json separately. Be explicit about silent audio. Do not substitute a storyboard, a still or a pre-rendered clip for either test.
+Test 2 — Independently direct a new 5 to 8 second silent Sudanese Arabic gag. A boy opens an umbrella under a perfectly clear sky. Only under his umbrella does it start raining. Use the bundled cast and neighbourhood, a clear cause and reaction, at least three angles, a newly rigged umbrella and short readable captions. Use scripts/new.mjs to make episodes/umbrella. Preserve the other episodes. Render and inspect the scene. Return its own MP4, story.js and episode.json separately. Be explicit about silent audio. Do not substitute a storyboard, a still or a pre-rendered clip for either test.

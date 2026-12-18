@@ -1,0 +1,4 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Hilla • frame viewer</title>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+<style>body{margin:0;background:#081421}canvas{display:block;height:100vh;margin:auto}</style></head>
+<body><div id="root"><canvas id="c"></canvas></div><script type="module">const p=await (await fetch('episode.json')).json();document.querySelector('#root').dataset.duration=p.frames/30;await import('./timeline.js');</script></body></html>

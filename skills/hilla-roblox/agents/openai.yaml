@@ -3,6 +3,8 @@ interface:
   short_description: Animate and check Sudanese 3D comedy shorts
   default_prompt: Use $hilla-roblox to direct a new Sudanese comedy, render the vertical
     film and inspect the cut.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
 policy:
   products:
   - chatgpt
