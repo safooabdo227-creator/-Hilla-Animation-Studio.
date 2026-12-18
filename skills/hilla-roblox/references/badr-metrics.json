@@ -1,0 +1,36 @@
+{
+  "frames": 2139,
+  "camera_runs": 47,
+  "run_frames": {
+    "min": 21,
+    "median": 41,
+    "max": 90
+  },
+  "FOV": {
+    "min": 36,
+    "median": 51,
+    "max": 93.79
+  },
+  "roll_degrees": {
+    "min": -4.93,
+    "median": -0.035,
+    "max": 8
+  },
+  "sfx": 132,
+  "cues": 49,
+  "light_frames": {
+    "day": 244,
+    "warm": 248,
+    "dusk": 410,
+    "room": 579,
+    "night": 262,
+    "store": 396
+  },
+  "clips": {
+    "GiantWalk": 283,
+    "RadioCall": 294,
+    "WindowPeek": 174,
+    "Idle": 60,
+    "ShowKey": 158
+  }
+}

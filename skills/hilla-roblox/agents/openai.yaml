@@ -1,0 +1,12 @@
+interface:
+  display_name: Hilla • Roblox Director
+  short_description: Animate and check Sudanese 3D comedy shorts
+  default_prompt: Use $hilla-roblox to direct a new Sudanese comedy, render the vertical
+    film and inspect the cut.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

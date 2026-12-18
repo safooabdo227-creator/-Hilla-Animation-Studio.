@@ -1,0 +1,12 @@
+_render/
+node_modules/
+.DS_Store
+.env
+.env.*
+*.log
+*.mp4
+*.mp4.json
+*.bundle
+*.zip
+*.part
+Hilla/

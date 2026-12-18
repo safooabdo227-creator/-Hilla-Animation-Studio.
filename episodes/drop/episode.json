@@ -1,0 +1,274 @@
+{
+  "title": "وقّع صاحبك",
+  "fps": 30,
+  "frames": 495,
+  "audio": "mix.wav",
+  "shadow": 0,
+  "shots": [
+    {
+      "start": 0,
+      "end": 26,
+      "light": "day",
+      "name": "The queue"
+    },
+    {
+      "start": 26,
+      "end": 65,
+      "light": "day",
+      "name": "Coin lands"
+    },
+    {
+      "start": 65,
+      "end": 99,
+      "light": "day",
+      "name": "Free ride"
+    },
+    {
+      "start": 99,
+      "end": 134,
+      "light": "dusk",
+      "name": "The rig"
+    },
+    {
+      "start": 134,
+      "end": 178,
+      "light": "dusk",
+      "name": "Eyes closed"
+    },
+    {
+      "start": 178,
+      "end": 192,
+      "light": "dusk",
+      "name": "Windup"
+    },
+    {
+      "start": 192,
+      "end": 229,
+      "light": "dusk",
+      "name": "Three misses"
+    },
+    {
+      "start": 229,
+      "end": 247,
+      "light": "dusk",
+      "name": "Last near miss"
+    },
+    {
+      "start": 247,
+      "end": 275,
+      "light": "dusk",
+      "name": "Walking off"
+    },
+    {
+      "start": 275,
+      "end": 314,
+      "light": "dusk",
+      "name": "Too soon"
+    },
+    {
+      "start": 314,
+      "end": 351,
+      "light": "dusk",
+      "name": "Little brother"
+    },
+    {
+      "start": 351,
+      "end": 374,
+      "light": "dusk",
+      "name": "No charge"
+    },
+    {
+      "start": 374,
+      "end": 392,
+      "light": "dusk",
+      "name": "Release"
+    },
+    {
+      "start": 392,
+      "end": 433,
+      "light": "dusk",
+      "name": "Trapdoor"
+    },
+    {
+      "start": 433,
+      "end": 464,
+      "light": "dusk",
+      "name": "Up they go"
+    },
+    {
+      "start": 464,
+      "end": 495,
+      "light": "dusk",
+      "name": "Winner"
+    }
+  ],
+  "captions": [
+    [
+      0,
+      13,
+      "في الحِلّة",
+      false
+    ],
+    [
+      13,
+      23,
+      "دي",
+      false
+    ],
+    [
+      24,
+      42,
+      "الناس كلّها",
+      false
+    ],
+    [
+      42,
+      51,
+      "بتدفع",
+      false
+    ],
+    [
+      51,
+      64,
+      "قروش",
+      true
+    ],
+    [
+      69,
+      94,
+      "إلّا أنا!",
+      true
+    ],
+    [
+      104,
+      122,
+      "كل خميس",
+      false,
+      1024
+    ],
+    [
+      122,
+      142,
+      "بعد المغرب",
+      true,
+      1024
+    ],
+    [
+      143,
+      159,
+      "عمّك دا",
+      false
+    ],
+    [
+      159,
+      179,
+      "بغمّض عيونو",
+      true
+    ],
+    [
+      184,
+      200,
+      "زُطْ!",
+      true,
+      1034
+    ],
+    [
+      204,
+      220,
+      "زُطْ!",
+      true,
+      1034
+    ],
+    [
+      224,
+      242,
+      "زُطْ!",
+      true,
+      1034
+    ],
+    [
+      249,
+      263,
+      "فجأة",
+      false
+    ],
+    [
+      263,
+      278,
+      "كل حاجة",
+      false
+    ],
+    [
+      278,
+      293,
+      "سكتت",
+      true
+    ],
+    [
+      296,
+      307,
+      "الحمد لله",
+      false
+    ],
+    [
+      307,
+      318,
+      "مشى",
+      true
+    ],
+    [
+      322,
+      333,
+      "وأخوي",
+      false
+    ],
+    [
+      333,
+      348,
+      "الصغير",
+      true
+    ],
+    [
+      353,
+      371,
+      "شَتِّتْ!",
+      true,
+      1040
+    ],
+    [
+      397,
+      416,
+      "أبووووي!",
+      true,
+      1026
+    ],
+    [
+      431,
+      445,
+      "والحِلّة",
+      false,
+      1000
+    ],
+    [
+      445,
+      459,
+      "كلّها",
+      false,
+      1000
+    ],
+    [
+      459,
+      472,
+      "تقوم",
+      false,
+      1000
+    ],
+    [
+      472,
+      491,
+      "تنطّ!",
+      true,
+      1000
+    ]
+  ]
+}

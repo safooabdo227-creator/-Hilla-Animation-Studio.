@@ -1,0 +1,13 @@
+{
+  "fps":30, "frames":108, "audio":null, "shadow":0,
+  "shots":[
+    {"start":0,"end":26,"name":"A little gust, then the hat makes a break for it","light":"day"},
+    {"start":26,"end":55,"name":"Follow the runaway over the rooftops","light":"day"},
+    {"start":55,"end":108,"name":"The perfect fit","light":"day"}
+  ],
+  "captions":[
+    [15,35,"طاقيّتي!\u200f",true,988],
+    [35,55,"ماشّة وين؟",false,988],
+    [76,106,"مقاسي ياخ!\u200f",true,965]
+  ]
+}
